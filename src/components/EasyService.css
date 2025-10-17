@@ -1,0 +1,31 @@
+.service-sec{
+    background-color: #EFF2F1;
+    padding-top: 100px;
+    padding-bottom: 60px;
+}
+.service-div{
+    padding: 10px;
+}
+.service-div i{
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(197, 191, 191);
+    border-radius: 50%;
+    padding: 10px;
+}
+.service-div h5{
+    padding-top: 30px;
+    font-size: 14px;
+    color: rgb(0, 0, 0);
+}
+.service-div p{
+    font-size: 14px;
+    color:rgb(97, 96, 96) ;
+}
+
+@media(min-width:768px){
+    .service-div{
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+}

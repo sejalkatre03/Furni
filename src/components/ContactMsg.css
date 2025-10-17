@@ -1,0 +1,63 @@
+.conatct-div{
+    background-color: #EFF2F1;
+    padding-bottom: 100px;
+    padding-top: 100px;
+}
+.Msgdiv1 i{
+    font-size: 20px;
+    background-color: #324F44;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+.Msgdiv1 p{
+    color: gray;
+    font-size: 15px;
+}
+.contactbtn{
+    background-color: #324F44;
+    border: none;
+    padding: 15px;
+    border-radius: 20px;
+    color: white;
+    margin-top: 10px;
+    width: 200px;
+}
+.contact1{
+    width: 250px;
+    border: 1px solid rgb(189, 185, 185);
+
+}
+.contact2{
+    width: 250px;
+    border: 1px solid rgb(189, 185, 185);
+}
+.sectorcontact{
+    padding-top: 30px;
+}
+
+
+@media(min-width:768px){
+    .Msgdiv1 i{
+        height: 50px;
+    }
+    .contact1{
+        width: 350px;
+    }
+    .contact2{
+        width: 700px;
+    }
+}
+
+@media(min-width:991px){
+.contact2{
+    width: 900px;
+}
+.contact1{
+    width: 330px;
+}
+.conatct-div{
+    padding-left: 200px;
+    padding-right: 200px;
+}
+}

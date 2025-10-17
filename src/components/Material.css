@@ -1,0 +1,67 @@
+.material-sec{
+    background-color: #EFF2F1;
+}
+.material-div{
+    padding-top: 70px;
+}
+.materialheading{
+    font-weight: bold;
+}
+.materialpara{
+    padding-top: 20px;
+    color: rgb(81, 79, 79);
+    line-height: 25px;
+    padding-bottom: 10px;
+}
+.materialbtn{
+    background-color: rgb(62, 59, 59);
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+}
+.materialdata{
+    /* background-color: white; */
+    padding: 20px;
+    text-align: center;
+    margin-top: 10px;
+}
+.material-main{
+     margin-top: 50px;
+}
+.materialdata img{
+    width: 200px;
+}
+.materialdata h4{
+    font-size: 17px;
+    padding-top: 20px
+}
+.materialdata p{
+    font-weight: bold;
+    color: rgb(73, 69, 69);
+}
+.materialdata:hover{
+    background-color: orange;
+}
+
+@media(min-width:991px){
+.material-main{
+    margin-top: 0px;
+}    
+.materialheading{
+    font-size: 35px;
+    padding-top: 60px;
+}
+.materialdata img{
+    width: 300px;
+}
+.materialdata h4{
+    font-weight: bold;
+}
+.materialdata{
+    padding-left: 30px;
+}
+.material-sec{
+    padding-bottom: 50px;
+}
+}

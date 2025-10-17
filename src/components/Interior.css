@@ -1,0 +1,47 @@
+.interior-sec{
+    background-color: #EFF2F1;
+    padding-top: 60px;
+    padding-bottom: 70px;
+}
+.interiorheading{
+   font-weight: 600;
+}
+.int-div{
+    padding-top: 50px;
+}
+.interiorpara{
+    padding-top: 20px;
+    color: gray;
+    font-size: 14px;
+    line-height: 25px;
+}
+.interiordetail{
+    color: gray;
+    font-size: 14px;
+    list-style-type:disc;
+    padding: 0;
+    padding-top: 10px;
+    line-height: 25px;
+}
+.interiorbtn{
+    background-color: rgb(72, 72, 72);
+    padding: 15px;
+    border-radius: 20px;
+    color: white;
+}
+.interior-explore{
+    padding-top: 20px;
+}
+
+@media(min-width:991px){
+.interdiv{
+    padding-right: 70px;
+}
+.int-div{
+    padding-left: 40px;
+    padding-top: 50px;
+}
+.interiorbtn{
+    letter-spacing: 3px;
+}
+}

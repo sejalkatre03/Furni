@@ -1,0 +1,72 @@
+.hero-sec{
+    background-color: #3B5D50;
+}
+.hero-div{
+    padding-top: 20px;
+}
+.heroheading{
+    font-size: 25px;
+    color: white;
+    font-weight: bold;
+}
+.heropara{
+    color: rgb(194, 189, 189);
+    padding-top: 10px;
+}
+.heroshop{
+    background-color: orange;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+.heroshop:hover{
+    background-color:#3B5D50 ;
+    border:1px solid darkgray;
+}
+.heroExplore{
+    border: 1px solid gray;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+}
+.heroExplore:hover{
+    background-color: orange;
+}
+.heronav{
+    display: flex;
+    column-gap: 20px;
+}
+
+@media(min-width:768px){
+.hero-div img{
+    width: 400px;
+    position: relative;
+    left: 250px;
+    bottom: 80px;
+} 
+.heroheading{
+    font-size: 40px;
+}   
+.hero-div{
+    padding-top: 30px;
+}
+.heronav{
+    padding-top: 10px;
+}
+}
+
+@media(min-width:991px){
+.hero-div img{
+    left: 0;
+    bottom: 70px;
+    width: 650px;
+}  
+.hero-div{
+    padding-top: 100px;
+}
+.heroheading{
+    font-size: 60px;
+} 
+.heropara{
+    width: 500px;
+} 
+}

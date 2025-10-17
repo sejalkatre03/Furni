@@ -1,0 +1,27 @@
+.team-sec{
+    padding-top: 100px;
+    text-align: center;
+    padding-bottom: 150px;
+    background-color: #EFF2F1;
+}
+.team-div{
+    padding: 10px;
+}
+.teamheading{
+    font-size: 30px;
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+.team-div h4{
+    padding-top: 20px;
+    text-decoration-line: underline;
+}
+.team-div p{
+    font-size: 15px;
+    color: gray;
+    padding-left: 35px;
+    padding-right: 15px;
+}
+.team-div nav a{
+    text-decoration: underline;
+}

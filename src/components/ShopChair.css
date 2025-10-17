@@ -1,0 +1,25 @@
+.shopchair{
+    background-color: #EFF2F1;
+    padding-top: 70px;
+    text-align: center;
+    padding-bottom: 90px;
+}
+.shopchair img{
+    width: 200px;
+    padding-top: 20px;
+}
+.shopchair h5{
+    font-size: 16px;
+    padding-top: 10px;
+}
+.shopchair p{
+    font-weight: bold;
+}
+.chair-sec:hover{
+    background-color: orange;
+}
+@media(min-width:991px){
+    .shopchair{
+        padding-bottom: 130px;
+    }
+}

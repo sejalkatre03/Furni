@@ -1,0 +1,26 @@
+.recent-div{
+    background-color: #EFF2F1;
+    padding-top: 70px;
+    padding-bottom: 90px;
+}
+.recentheading{
+    font-weight: 600;
+    padding-bottom: 10px;
+}
+.recentview{
+  border-bottom: 1px solid black;
+  font-size: 14px;
+}
+.recentdata{
+    padding-top: 30px;
+}
+.recentdata img{
+    border-radius: 20px;
+}
+.recentdata p{
+    padding-top: 13px;
+    font-size: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-weight: bold;
+}
